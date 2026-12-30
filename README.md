@@ -6,6 +6,7 @@
   <p>
     <a href="https://linkedin.com/in/ahmed-sadek-13a711259"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
     <a href="https://twitter.com/ahmed06092294"><img src="https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Follow on Twitter" /></a>
+    <a href="https://www.kaggle.com/ahmedsadek07"><img src="https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle profile" /></a>
     <img src="https://komarev.com/ghpvc/?username=AhmedSadek1234567890&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile views" />
   </p>
 </div>
