@@ -1,6 +1,7 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=220&section=header&text=Ahmed%20Sadek&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" alt="Ahmed Sadek profile banner" width="100%" />
-  <h3>Mechatronics Engineering · Control Systems · Robotics · Machine Learning</h3>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:172554,100:2563EB&height=220&section=header&text=Ahmed%20Sadek&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" alt="Animated Ahmed Sadek profile banner" width="100%" />
+  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=60A5FA&center=true&vCenter=true&width=700&lines=Mechatronics+Engineering;Control+Systems+%7C+Robotics+%7C+Signal+Processing;Turning+ideas+into+real-world+systems" alt="Animated introduction: Mechatronics Engineering, Control Systems, Robotics, and Signal Processing" />
   <p>Building practical projects where intelligent software meets real-world systems.</p>
   <p>
     <a href="https://linkedin.com/in/ahmed-sadek-13a711259"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
@@ -47,15 +48,17 @@
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
 </p>
 
-## 📈 GitHub at a Glance
+## 📈 GitHub Dashboard
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AhmedSadek1234567890&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Ahmed's GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedSadek1234567890&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=AhmedSadek1234567890&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Ahmed's GitHub statistics" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedSadek1234567890&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
   <br />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AhmedSadek1234567890&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AhmedSadek1234567890&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="95%" />
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F172A&height=100&section=footer" alt="Decorative footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0B1020&height=110&section=footer" alt="Decorative animated footer" width="100%" />
 </div>
